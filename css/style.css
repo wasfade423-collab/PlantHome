@@ -1,0 +1,68 @@
+.lobster-regular {
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.jost {
+  font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+}
+.btn{
+    border: 1px solid #eab308;
+    background-color: #eab308;
+    border-radius: 12px;
+    padding: 8px 20px; 
+    cursor: pointer;
+    transition-duration: 0,3;
+}
+.btn span{
+ font-weight: bold;
+}
+.btn:hover{
+    opacity: 90%;
+}
+.btn_outline{
+   background-color: transparent;
+   transition-duration: 0,3;
+}
+.btn_outline:hover{
+    background-color: #eab308;
+}
+.animation{
+    animation: move 3s linear infinite;
+}
+.rotate{
+    animation: rotate 15s linear infinite; 
+}
+.scaleUp{
+    animation: scaleUp 3s linear infinite;
+}
+
+
+@keyframes move{
+    50%{
+        transform: translateY(-1rem);
+    }
+}
+@keyframes rotate{
+    0%{
+        transform: rotate(0deg); 
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+@keyframes scaleUp{
+    0%{
+        transform: scale(0.8);
+    }
+    50%{
+        transform: scale(1.2);
+    }
+    100%{
+        transform: scale(0.8);
+    }
+}

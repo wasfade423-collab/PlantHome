@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Lobster&display=swap" rel="stylesheet">
+    <link href='https://cdn.boxicons.com/3.0.6/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/sortie.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-green-950 text-white tracking-wider"></body>
+    <header class="px-[12px] md:px-[32px] bg-green-950 fixed w-full top-0 left-0 z-50">
+        <nav class="container flex items-center justify-between h-16 sm:h-20">
+            <div class=" sm:text-2xl lobster-regular">IndorePlants.</div>
+            <div id="nav-menu" class="bg- green-500/80 backdrop-blur-sm flex items-center  duration-399 absolute top-0 left-[-100%] min-h-[80vh] 
+            w-full overflow-hidden justify-center lg:static bg-green-950/80 lg:min-h-fit lg:bg-transparent lg:w-auto">   
+                <ul class="flex flex-col items-center gap-8 lg:flex-row"> 
+                    <li><a href="" class="navlink text-lg font-bold duation-300  hover:text-yellow-500 ">Home</a></li>
+                    <li><a href="" class="navlink text-lg font-bold duation-300  hover:text-yellow-500 ">About</a></li>
+                    <li><a href="" class="navlink text-lg font-bold duation-300  hover:text-yellow-500 ">Populars</a></li>
+                    <li><a href="" class="navlink text-lg font-bold duation-300  hover:text-yellow-500 ">Populars</a></li>
+                    <li><a href="" class="navlink text-lg font-bold duation-300  hover:text-yellow-500 ">Review</a></li>
+                    
+                </ul>
+                <div class="lg:hidden absolute bottom-0 -riht-10 opacity-90">
+                    <img src="assets/leaf-1.png" class="w-32" alt="">
+                 </div>
+                <div class="lg:hidden abslute top-5 -left-5 opacity-90 rotate-90">
+                    <img src="assets/leaf-2.png" class="w-32" alt="">
+                </div>
+            </div>
+            <div class="lg:hidden text-xl sm:txt-3xl cursor-pointer z-50">
+                <b class="cursor-pointer text-2xl" id="hamburger">&equiv;</b>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!-- Hero -->
+        <section class="px-[6%] py-20 md:py-28 relative ">
+            <div class="container">
+                <!--  cercle de simulation -->
+                <div class="rounded-full blur-3xl -z-10 opacity-40 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 absolute w-64 h-64 bg-green-700">
+
+                </div>
+
+                <!--  cercle de simulation -->
+                <div class="rounded-full blur-3xl -z-10 opacity-40 right-6 bottom-0 absolute w-64 h-64 bg-green-700">
+
+                </div>                
+
+                <div class="flex lg:flex-row flex-col items-center gap-5">
+                    <!-- content -->
+                    <div class="w-full space-y-5 lg:w-1/2">
+                        <h1 class="text-3xl md:ext-4xl xl:text-5xl font-bold">
+                            <span class="text-yellow-500">Plants</span> make a <br>positive <span class="text-yelleow-500">Impact</span> on <br> four environment
+                        </h1>
+                        <p class="text-yellow-300 lobster-regular">
+                            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quae praesentium placeat consequuntur recusandae temporibus nulla neque cumque, optio ex voluptas voluptatum,
+                            id veritatis reiciendis dolores distinctio aut et expedita? Explicabo.
+                        </p>
+                        <div class="flex flex-col gap-2 sm:flex-row md:gap-4 lg:pt-5 xl:pt-10">
+                            <button class="btn">
+                                <span>Shop Now</span>
+                                <i class='bx  bx-leaf-alt'></i> 
+                            </button>
+                            <button class="btn btn_outline">
+                                <span>Know More</span>
+                                <i class='bx  bx-leaf-alt'></i> 
+                            </button>
+                        </div>
+                        <p class="text-xs font-slate-300">Vous aurez 30 Jours d'essais.</p>
+                        <div class="text-lg flex items-center gap-5 lg:pt-10">
+                            <i class="fa-brands fa-facebook-f text-slate-300 hover:text-yellow-500 duration-300 cursor-pointer"></i>
+                            <i class="fa-brands fa-whatsapp  text-slate-300 hover:text-yellow-500 duration-300 cursor-pointer"></i>
+                            <i class="fa-brands fa-instagram  text-slate-300 hover:text-yellow-500 duration-300 cursor-pointer"></i>
+                            <i class="fa-brands fa-x-twitter  text-slate-300 text-base hover:text-yellow-500 duration-300 cursor-pointer"></i>
+                        </div>
+                    </div>
+                    <!--  image -->
+                    <div class="w-full relative lg:w-1/2">
+                        <img src="assets/home.png" alt="">
+                        <!-- leaf -->
+                        <div class="absolute -top-10 right-0 opacity-30 xl:top-5 animation">
+                            <i class='bx  bx-leaf-alt  text-6xl text-yellow-500'></i> 
+                        </div>
+                        <!-- flower -->                     
+                        <div class="absolute rotate bottom-0 left-0 opacity-30 xl:bottom-12">
+                            <i class='bx  bx-florist text-6xl text-yellow-500'></i>  
+                        </div>
+                        <!-- plant -->
+                        <div class="hidden scaleUp lg:block absolute -top-10 -left-5 opacity-30">
+                            <i class='bx  bx-plant-pot text-6xl text-yellow-500'></i>  
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- services -->
+        <div class=" bg-white text-green-900 px-[6%] py-20">
+            <div class="container w-full grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+                <!--  card1 -->
+                <div class="border border-green-900 cursor-pointer p-5 
+                rounded-md hover:shadow-2xl hover: -translate-y-1 duration-300 space-y-5">
+                    <div class="flex items-center gap-5">
+                        <i class='bx  bx-truck text-3xl md:text-4xl xl:text-5xl'></i> 
+                        <p class="md:text-lg font-bold">
+                            Fast <br>
+                            Delivery
+                        </p>
+                    </div>
+                    <p class="lobster-regular">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis alias?
+                    </p>
+                </div>
+                <!--  card2 -->
+                <div class="border border-green-900 cursor-pointer p-5 
+                rounded-md hover:shadow-2xl hover: -translate-y-1 duration-300 space-y-5">
+                    <div class="flex items-center gap-5">
+                        <i class='bx  bx-headphone-mic text-3xl md:text-4xl xl:text-5xl'></i> 
+                        <p class="md:text-lg font-bold">
+                            Great Costumer <br>
+                            service
+                        </p>
+                    </div>
+                    <p class="lobster-regular">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis alias?
+                    </p>
+                </div>
+                <!--  card3 -->
+                <div class="border border-green-900 cursor-pointer p-5 
+                rounded-md hover:shadow-2xl hover: -translate-y-1 duration-300 space-y-5">
+                    <div class="flex items-center gap-5">
+                        
+                        <i class='bx  bx-plant-pot text-3xl md:text-4xl xl:text-5xl'></i> 
+                        <p class="md:text-lg font-bold">
+                            Originales <br>
+                            Plantes
+                        </p>
+                    </div>
+                    <p class="lobster-regular">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis alias?
+                    </p>
+                </div>
+                <!--  card4 -->
+                <div class="border border-green-900 cursor-pointer p-5 
+                    rounded-md hover:shadow-2xl hover: -translate-y-1 duration-300 space-y-5">
+                    <div class="flex items-center gap-5"> 
+                        <i class='bx  bx-dollar-circle text-3xl md:text-4xl xl:text-5xl'></i> 
+                        <p class="md:text-lg font-bold">
+                            affordable <br>
+                            Price
+                        </p>
+                    </div>
+                    <p class="lobster-regular">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis alias?
+                    </p>
+                </div>                                                                                
+            </div>
+        </div>
+        <!-- about Us -->
+        <section id="about" class="px-[6%] relative overflow-hidden">
+            <div class="absolute -top-8 -right-12 opacity-50">
+                <img src="assets/leaf-3.png" alt="" class="w-40 md:w-52 xl:w-64">
+            </div>
+            <div class="flex flex-col gap-3 items-center text-center mb-10 md:mb-20">
+                <h2 class="text-2xl md:text-3xl xl:text-4xl text-yellow-500  lobster-regular">About Us</h2>
+                <p class="max-w-2xl">Follow instructions for more </p>
+            </div>
+            <div class="container space-y-10 xl:space-y-0">
+                <!-- items1 -->
+                <div class="flex flex-col items-center lg:flex-row gap-5">
+                    <!-- image -->
+                     <div class="w-full lg:w-1/2">
+                        <img src="assets/plant-1.png" class="w-full sm:w-2/3 lg:w-full xl:w-2/3 mx-auto" alt="">
+                     </div>
+                    <!-- contet -->
+                    <div class="w-full lg:w-1/2 ">
+                        <div class="space-y-5">
+                            <h3>
+                                Make your <span class="text-xl md:text-2xl xl:text-3xl text-yellow-500">organic</span><br>garden
+                            </h3>
+                            <p class="lobster-regular text-slate-300">
+                                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Obcaecati ipsum et doloremque veritatis, officia id quisquam. Accusamus tempora repellendus, voluptatem cupiditate, tenetur, nobis asperiores quos cumque alias magni molestias placeat.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- items2 -->
+                <div class="flex flex-col items-center lg:flex-row-reverse gap-5">
+                    <!-- image -->
+                     <div class="w-full lg:w-1/2">
+                        <img src="assets/plant-2.png" class="w-full sm:w-2/3 lg:w-full xl:w-2/3 mx-auto" alt="">
+                     </div>
+                    <!-- contet -->
+                    <div class="w-full lg:w-1/2 ">
+                        <div class="space-y-5">
+                            <h3>
+                                Viens avec nous <span class="text-xl md:text-2xl xl:text-3xl text-yellow-500">plantons</span><br>une plante
+                            </h3>
+                            <p class="lobster-regular text-slate-300">
+                                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Obcaecati ipsum et doloremque veritatis, officia id quisquam. Accusamus tempora repellendus, voluptatem cupiditate, tenetur, nobis asperiores quos cumque alias magni molestias placeat.
+                            </p>
+                        </div>
+                    </div>
+                </div>                
+            </div>
+        </section>
+        <!-- Popular section -->
+        <section id="popular" class="bg-green-900 px-[6%]">
+            <div class="flex flex-col gap-3 items-center text-center mb-40 md:mb-28">
+                <h2 class="text-2xl md:text-3xl xl:text-4xl text-yellow-500  lobster-regular">Your Choice plant</h2>
+                <p class="max-w-2xl">Follow instructions for more </p>
+            </div>
+            <div class="container w-full">
+                <!-- card 1 -->
+                <div class=" bg-green-950 p-10 pt-24 rounded-md relative">
+                    <img src="assets/cart-1.png" alt="" class="w-56 absolute top-0 right-1/2  transform translate-x-1/2 -translate-y-3/5  duration-500">
+                    <p class="italic">Nerophrolepis exaltata</p>
+                    <h3>Boston Fern</h3>
+                    <div class="text-yellow-500 text-xs">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke text-gray-500"></i>
+                        <i class="fa-regular fa-star text-gray-500"></i>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <p class="text-xs">
+                            $5
+                        </p>
+                        <button class="bg-yellow-500 px-2 py-1 rounded-sm text-xl">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+      
+    <!--Font used Lobster Jost-->
+    <!-- <h1 class="lg:w-[768px] md:w-[540px] xl:w-[1180px] sm:w-[340px] text-3xl font-bold underline p-[12px] 
+    md:p-[32px] bg-green-500 container sm:bg-red-400 xl:bg-purple-400 lg:bg-yellow-400 md:bg-blue-400
+    text-white mx-auto" style="font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">Hello World</h1> -->
+    <script src="main.js"></script>
+
+</body>
+</html>  
