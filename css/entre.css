@@ -1,1 +1,8 @@
 @import 'tailwindcss';
+
+.swiper-pagination-bullet{
+    @apply bg-green-500 w-3 h-3;
+}
+html{
+    @apply overflow-x-hidden scroll-smooth;
+}
